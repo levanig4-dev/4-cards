@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+background-color: #a7cee3;
+font-family: propins;
+min-height: 100vh;
+
+}
+
+.first-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 22px;
+    
+}
+
+.reliable {
+    width: 459.622px;
+    color: #4D4F62;
+    font-size: 36px;
+    font-weight: 275;
+    letter-spacing: 0.25px;
+    margin-left: 100px;
+    
+
+}
+.powered {
+    width: 456.517px;
+    color: #4D4F62;
+    font-size: 36px;
+    font-weight: 600px;
+    padding-bottom: 22px;
+    margin-left: 100px;
+}
+.text {
+    width: 460px;
+    color: #4D4F62;
+    font-size: 15px;
+    text-align: center;
+    padding-bottom: 86px;
+    letter-spacing: 0.104px;
+    
+}
+/* four cards  */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    grid-template-rows: auto auto;
+    gap: 25px;
+    justify-items: center; /* center the cards inside grid cells */
+    align-items: center;
+}
+
+
+
+
+/* turquoise box */
+.supervisor {
+    width: 350px;
+    height: 250px;
+    background: #fff;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.50);
+    text-align: left;
+    border-top: 4px solid transparent;
+    position: relative;
+    border-top-color: #44D3D2;
+    grid-column: 1;
+    grid-row: 1 / span 2; 
+
+}
+.title-supervisor {
+margin-bottom: 6px;
+}
+
+.sup-magn {
+    position: absolute;
+  bottom: 32px;
+  right: 32px;
+  width: 64px;
+    
+}
+/* red box */
+.Team-Builder {
+    width: 350px;
+    height: 250px;
+    background: #fff;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.50);
+    grid-column: 2;
+    grid-row: 1;
+    border-top: 4px solid transparent;
+    position: relative;
+    border-top-color:#EA5454;
+
+}
+
+.titel-Team-Builder {
+    margin-bottom: 6px;
+}
+.house {
+    position: absolute;
+    bottom: 32px;
+    right: 32px;
+    width: 64px;
+}
+/* orang box */
+.Karma {
+    width: 350px;
+    height: 250px;
+    background: #fff;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.50);
+    text-align: left;
+    border-top: 4px solid transparent;
+    position: relative;
+    border-top-color:#FCAE4A;
+    grid-column: 2;
+    grid-row: 2;
+    }
+
+    .bulb {
+        position: absolute;
+        bottom: 32px;
+        right: 32px;
+        width: 64px;
+    }
+    .title-Karma {
+        margin-bottom: 6px;
+    }
+
+/* blue box  */
+.Calculator {
+    width: 350px;
+    height: 250px;
+    background: #fff;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.50);
+    text-align: left;
+    border-top: 4px solid transparent;
+    position: relative;
+    border-top-color:#549EF2;
+    grid-column: 3;
+    grid-row: 1 / span 2; 
+
+}
+
+.display {
+    position: absolute;
+        bottom: 32px;
+        right: 32px;
+        width: 64px;
+
+}
+
+.title-Calculator {
+    margin-bottom: 6px;
+}
+
+
+    
